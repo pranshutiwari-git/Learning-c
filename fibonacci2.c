@@ -4,17 +4,17 @@
 #include<stdio.h>
 int main()
 {
-    int a = 0, b = 1,x = 0, t; 
+    int a = 0, b = 1,x, t; 
     printf("Enter the number of terms: \n");
     scanf("%d",&t);
-    printf("%d %d ", a, b);
-    for(int i=0; i<=t; i++)
+    printf("%d %d",a,b);
+    for(int i=1; i<t; i++)
+    {if
     {
         x = a + b;
         a = b;
         b = x;
-        printf("%d ",x);
-    }
+        printf("%d",x);    }
 return 0;
 
 }
